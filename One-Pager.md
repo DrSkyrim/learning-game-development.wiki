@@ -34,5 +34,5 @@ Cadgas's Organic Farm (WIP Name)
 * Tools: what main software will your team be using? (Game engine, project management tool, graphics, audio, etc.)
 > * Game Engine: Godot
 > * Project Management Tool: Trello (unless Moodle can be used to limit amount of notification systems)
-> * Graphics: 
+> * Graphics: 2d raster art (software: Clip Studio Paint)
 > * Audio: open source music from some library (such as https://commons.wikimedia.org/wiki/Category:Audio_files)
