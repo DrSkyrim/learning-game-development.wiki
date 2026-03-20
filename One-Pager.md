@@ -36,4 +36,6 @@ Cadgas's Organic Farm (WIP Name)
 > * Project Management Tool: Trello (unless Moodle can be used to limit amount of notification systems)
 > * Graphics: 2d raster art (software: Clip Studio Paint)
 > * Audio: open source music from some library (such as https://commons.wikimedia.org/wiki/Category:Audio_files)
+
+PDF version control: 
 [One Pager_v1.pdf](https://github.com/user-attachments/files/26137229/One.Pager_v1.pdf)
