@@ -39,3 +39,4 @@ Cadgas's Organic Farm (WIP Name)
 
 PDF version control: 
 [One Pager_v1.pdf](https://github.com/user-attachments/files/26137229/One.Pager_v1.pdf)
+[One Pager_v2.pdf](https://github.com/user-attachments/files/26137748/One.Pager_v2.pdf)
