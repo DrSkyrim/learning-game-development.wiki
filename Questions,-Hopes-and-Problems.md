@@ -1,0 +1,2 @@
+A wiki page where we can collect all questions, problems and hopes that rise through out the development process.
+We can use this also as a platform to document answers more casually and avoid the email spamming that issues are creating (pun intended). 
