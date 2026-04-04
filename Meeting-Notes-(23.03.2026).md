@@ -26,6 +26,7 @@ Martin
 > > * making an emotional attachment for the game,
 > 2. something shop and power-up related
 > > * these notes are written 4.4.2026 so my memory of that idea is a bit fuzzy
+> > * "The shop was basically to award player currency based on how well they performed which they could spend on power-ups" (Martin, 2026, Discord clarification [trust me, it happened])
 * Martin's sick being was liked by other group members
 > easy narrative decision
 > easy to attach a mascot to the mix
@@ -37,7 +38,8 @@ Martin
 > * core message: "local organic food is better but sometimes GMOs has to do"
 > * discussion flourished towards restricting movement for the next levels, mimicking the idea that organic foods are more nutritious and thus recovering more
 > * additionally, the team wanted to keep the time pressure out of the design
-* Cadgas pitched capybara as the mascot and the being for being sick
+* Capybara as the mascot and the being for being sick
+> * FIX: Martin joked about capybara but Erik picked up the idea when Cadgas was hyping it
 > * chosen as the central character
 > * discussion about having capybara with outfits (hats and shirts) to let the player to customize their process
 > * Cadgas started to visualize how the web page can be implemented for that purpose
@@ -46,3 +48,18 @@ Martin
 End of the meeting
 
 (Note: if anything else was discussed during this meeting that I did not remember to collect, please ping me.)  
+
+# Easter Check-In Meeting
+## Overview
+Description: Check-in meeting regarding the progress and design matters
+Date: 03.04.2026
+Time: 18:30 - 19:45
+Location: Astra Ground Floor
+
+Participants:
+Alesia
+Cadgas
+Erik (assumed note taker)
+Martin
+
+## Notes
