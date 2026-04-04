@@ -1,3 +1,8 @@
+List of all scheduled meetings and their notes.   
+Retrospective notes are highlighted as [Retro]
+
+# Post-Seminar Analysis Meeting [Retro]
+## Overview
 Meeting description: Design meeting, going over the Mikhail/Leonardo feedback and making a draft of Game Design Document (from Discord)   
 Date: 23.03.2026   
 Time: 13:30 - 16:00   
@@ -9,7 +14,7 @@ Cadgas
 Erik (assumed note taker)   
 Martin   
 
-Notes:
+## Notes
 * analyzed the feedback received from the previous Friday (19.03.2026) seminar
 * overall feeling: the direction is good for the serious and ludic goal, framing device needs to be correct
 > * MDA => A is failing while M has a solid ground
