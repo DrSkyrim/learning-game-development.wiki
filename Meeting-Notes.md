@@ -186,5 +186,34 @@ Martin
 > > * 2x2 baskets
 > > * 3x3 baskets
 > > this topic will be returned later
-* 
+* focus of the Friday 10.04.2026 Prototype
+> * it was agreed that the project is skipping the graybox stage
+> > * it could be argued that graybox does not make sense in 2D environment
+> * the Friday 10.04.2026 prototype was defined as "white-ishbox"
+> * scope
+> > * simple slide puzzle mechanic
+> > * keyboard to control baskets
+> > > * WASD for one basket, arrow keys for the other
+> > * 3 levels
+> > > * simple levels to test the mechanics and baskets
+* Martin requested more time to research and play with how mouse and touch controls can exist at the same time in Godot
+> * this was also reason to use keyboard for the white-ishbox
+> * Erik had a comment about the unintented multiplayer aspect with the keyboard layout
+> > * this increased a 5 minute discussion
+> > * the main concern was that the multiplayer aspect would conflict with the serious goal
+> > * the comment was taken as a side note and agreed to be relevant only if the course responsible makes an interdisciplinary action to force the project the re-evaluate the idea
+* Level design discussion over the reference game
+> * Alesia presented the 10 reference pictures of the first 10 levels in the Drop the Cat game (later the reference game) 
+> * Slight discussion if those level should be recreated directly or not
+> * Martin tested the reference during the meeting
+> > * Cadgas had tested it prior the meeting
+> > * Erik saw 5-minutes of playtime when Alesia pitched the idea
+> * it was agreed that the reference pictures should be used as a direction but not the foundation
+> > * the reference game and our game do not share the goal
+> > > * the reference game's goal: collect all cats in respective baskets
+> > > * our game's goal: collect either all GMO or organic produce in their respective baskets
+> > * the reference game and our game do not share the focus on the mechanic
+> > > * the reference game's focus: multiple different shaped baskets depending on the level
+> > > * our game's focus: only two baskets per level (as for now)
+> * the focus should be to get the white-ishbox prototype done so a proper understanding of the level design challenges could be studied
 End of the meeting   
