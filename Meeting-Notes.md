@@ -51,7 +51,8 @@ Martin
 > * Cadgas started to visualize how the web page can be implemented for that purpose
 * agreed to have a Godot/GitHub-centered meeting next day (24.03.2026
    
-_End of the meeting  _  
+_End of the meeting_   
+    
 # Godot/GitHub Meeting [Retro]
 ## Overview
 Description: Martin gives basics about Godot and GitHub for rest of the team   
@@ -114,7 +115,8 @@ Martin [online]
 > * 3 different fruits/vegetables
 > * playable on both PC and Mobile
    
-_End of the meeting  _ 
+_End of the meeting_   
+    
 # Easter Check-In Meeting
 ## Overview
 Description: Check-in meeting regarding the progress and design matters   
@@ -217,4 +219,5 @@ Martin
 > > > * our game's focus: only two baskets per level (as for now)
 > * the focus should be to get the white-ishbox prototype done so a proper understanding of the level design challenges could be studied
    
-_End of the meeting  _  
+_End of the meeting_   
+     
