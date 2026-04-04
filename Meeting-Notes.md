@@ -1,6 +1,8 @@
 List of all scheduled meetings and their notes.   
 Unless otherwise stated in the meeting Overview, Erik handles note taking and documentation.   
 
+Since the game is using fruits and vegetables, and the conversation (prior 4.4.2026) has been using both terms, in the Meeting Notes the term Produce is used for both fruits and vegetables. If a topic had specific focus on either fruits or vegetables, it is highlighted by using the respective focused word.   
+
 Retrospective notes are highlighted as [Retro]   
 Note: if anything else was discussed during this meeting that I did not remember to collect, please ping me.   
 
@@ -127,5 +129,62 @@ Erik
 Martin   
 
 ## Notes
-
+* Erik was late for the meeting about 15 minutes
+> * if someone can, please provide me a summary about the event
+* taking an overview of Cadgas's level design brainstorming and Alesia's prototype assets
+> * Cadgas demonstrated level and game design ideas in an engine I was not familiar with
+> * Demonstration was using Alesia's prototype assets
+* Martin focused on keeping Cadgas in the "10 levels and 3 mechanics" realm
+> * In 10 level structure, the game should introduce only 3 mechanics, addition to the core slide mechanic
+> * During the meeting, ice-physics was the only additional mechanic discussed (see later bullet point)
+> * In the One Pager, rotating the organic basket was presented as a potential mechanic (not discussed further yet) 
+* Core mechanic discussion
+> * Martin was in the belief that the game is using ice physics
+> * Erik and Alesia were in the belief that the game is using tile-based movement
+> * after a small and cold discussion between North and South Baltic Sea representatives, it was agreed that the game should use the tile-based movement and ice-physics would be introduced as a new mechanic 
+* The core mechanic discussion also intersected with if the game should count tile movements or slides
+> * both were seen doable and having own advantages
+> * it was agreed that Martin chooses what they prefer for the next Friday (10.04.2026) prototype
+> * if needed, the could mechanic can be A-B tested in the future
+* Narrative build
+> * it was discussed that the game should present in-game narration to tell the player about
+> > * the premise of the game
+> > * the new mechanic
+> > * the end of the game
+> narration was suggested to be cutscene-based
+> > * Erik had a concern that cutscenes break the game flow for the bus game design
+> > * Martin and Cadgas assured that cutscenes would not appear after each level
+> > * flag to have the cutscene skipped if the player has already seen it (wishlisted?)
+* the team brainstormed the idea to use comic strips as cutscenes
+> > * four panels
+> > * no text
+> > * focus on what is ahead
+* aesthetics of the game
+> * Erik had another concern about what is the setting for the puzzles
+> > * how does the puzzle area look like
+> * the two premise ideas were discussed: a grocery store and a farmland
+> * for now, the grocery store layout was chosen
+> > * due to the ice-physic idea, the grocery store made the most sense with "wet floor" idea
+> > * it was difficult to think what would be slippery in the farmland
+* Alesia and agreed sheets
+> * what was presented in front of Erik, it seemed that all assets were in the same sheet
+> * it was agreed to separate visual assets in following categories
+> > * tile map (the area where puzzle happens) [Level]
+> > * baskets (the object the player can control) [Token]
+> > * produce (objects the player collects) [Collectables]
+> * all sheets should be 640*192 (10x3 when calculated by the agreed tilesize)
+> * there should be 5 sheets
+> > * tile map
+> > * GMO Produce
+> > * Organic Produce
+> it was agreed that the sheets should be created but there should be only the bare minimum for the Friday prototype
+> > * wall for the tilemap
+> > * one fruit per type (GMO/Organic)
+> > * different sized baskets
+> * NOTE: on 4.4.2026, it was further discussed that the basket could/should be categorized even deeper due to the different sizes and how they occupy tiles
+> > * 1x1 baskets
+> > * 2x2 baskets
+> > * 3x3 baskets
+> > this topic will be returned later
+* 
 End of the meeting   
