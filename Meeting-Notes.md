@@ -1,5 +1,9 @@
 List of all scheduled meetings and their notes.   
-Retrospective notes are highlighted as [Retro]
+Unless otherwise stated in the meeting Overview, Erik handles note taking and documentation.   
+
+Retrospective notes are highlighted as [Retro]   
+Note: if anything else was discussed during this meeting that I did not remember to collect, please ping me.   
+
 
 # Post-Seminar Analysis Meeting [Retro]
 ## Overview
@@ -45,10 +49,22 @@ Martin
 > * Cadgas started to visualize how the web page can be implemented for that purpose
 * agreed to have a Godot/GitHub-centered meeting next day (24.03.2026
 
-End of the meeting
+End of the meeting   
+# Godot/GitHub Meeting [Retro]
+Description: Martin gives basics about Godot and GitHub for rest of the team
+Date: 24.03.2026
+Time: 18:00 - 19:45
+Location: A207 (Study Center's Group Room) [Hybrid]
 
-(Note: if anything else was discussed during this meeting that I did not remember to collect, please ping me.)  
+Participants:
+Alesia
+Cadgas
+Erik
+Martin [online]
 
+## Notes
+
+End of the meeting   
 # Easter Check-In Meeting
 ## Overview
 Description: Check-in meeting regarding the progress and design matters
@@ -63,3 +79,5 @@ Erik (assumed note taker)
 Martin
 
 ## Notes
+
+End of the meeting   
