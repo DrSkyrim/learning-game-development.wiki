@@ -1,0 +1,43 @@
+Meeting description: Design meeting, going over the Mikhail/Leonardo feedback and making a draft of Game Design Document (from Discord)
+Date: 23.03.2026
+Time: 13:30 - 16:00
+Location: A209 (Study Center's Group Rooms)
+
+Participants (first name):
+Alesia
+Cadgas
+Erik (assumed note taker)
+Martin
+
+Notes:
+* analyzed the feedback received from the previous Friday (19.03.2026) seminar
+* overall feeling: the direction is good for the serious and ludic goal, framing device needs to be correct
+> * MDA => A is failing while M has a solid ground
+> * main issue: points do not make sense if the player does not care about the replayability or highscores (/leaderboards)
+* Erik presented one idea before the meeting: frame the game as a local grocery store trying to have a market edge against bigger chains
+> * GMO produce would be easier to collect but reduce customer points, organic produce would increase/hold customer points
+* Marting presented two ideas during the meetings
+> 1. a sick being that needs proper food to survive
+> > * making an emotional attachment for the game,
+> 2. something shop and power-up related
+> > * these notes are written 4.4.2026 so my memory of that idea is a bit fuzzy
+* Martin's sick being was liked by other group members
+> easy narrative decision
+> easy to attach a mascot to the mix
+* idea got polished as: an animal needs to be fed by one of the produce types (GMO or Organic) within the moves
+> combines both Erik's "losing customer" and Martin's narrative hook
+* GMO vs Organic food is less associated with points and more with the resources for the next level
+> * initially discussion was about making point gaps/thresholds that the player would need to match in order to continue
+> * this was seen a bit overwhealming and challenging for the core message perspective
+> * core message: "local organic food is better but sometimes GMOs has to do"
+> * discussion flourished towards restricting movement for the next levels, mimicking the idea that organic foods are more nutritious and thus recovering more
+> * additionally, the team wanted to keep the time pressure out of the design
+* Cadgas pitched capybara as the mascot and the being for being sick
+> * chosen as the central character
+> * discussion about having capybara with outfits (hats and shirts) to let the player to customize their process
+> * Cadgas started to visualize how the web page can be implemented for that purpose
+* agreed to have a Godot/GitHub-centered meeting next day (24.03.2026
+
+End of the meeting
+
+(Note: if anything else was discussed during this meeting that I did not remember to collect, please ping me.)  
