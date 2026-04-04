@@ -1,13 +1,13 @@
-Meeting description: Design meeting, going over the Mikhail/Leonardo feedback and making a draft of Game Design Document (from Discord)
-Date: 23.03.2026
-Time: 13:30 - 16:00
-Location: A209 (Study Center's Group Rooms)
+Meeting description: Design meeting, going over the Mikhail/Leonardo feedback and making a draft of Game Design Document (from Discord)   
+Date: 23.03.2026   
+Time: 13:30 - 16:00   
+Location: A209 (Study Center's Group Rooms)   
 
-Participants (first name):
-Alesia
-Cadgas
-Erik (assumed note taker)
-Martin
+Participants (first name):   
+Alesia   
+Cadgas   
+Erik (assumed note taker)   
+Martin   
 
 Notes:
 * analyzed the feedback received from the previous Friday (19.03.2026) seminar
