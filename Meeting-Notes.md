@@ -51,32 +51,33 @@ Martin
 
 End of the meeting   
 # Godot/GitHub Meeting [Retro]
-Description: Martin gives basics about Godot and GitHub for rest of the team
-Date: 24.03.2026
-Time: 18:00 - 19:45
-Location: A207 (Study Center's Group Room) [Hybrid]
+## Overview
+Description: Martin gives basics about Godot and GitHub for rest of the team   
+Date: 24.03.2026   
+Time: 18:00 - 19:45   
+Location: A207 (Study Center's Group Room) [Hybrid]   
 
-Participants:
-Alesia
-Cadgas
-Erik
-Martin [online]
+Participants:   
+Alesia   
+Cadgas   
+Erik   
+Martin [online]   
 
 ## Notes
 
 End of the meeting   
 # Easter Check-In Meeting
 ## Overview
-Description: Check-in meeting regarding the progress and design matters
-Date: 03.04.2026
-Time: 18:30 - 19:45
-Location: Astra Ground Floor
+Description: Check-in meeting regarding the progress and design matters   
+Date: 03.04.2026   
+Time: 18:30 - 19:45   
+Location: Astra Ground Floor   
 
-Participants:
-Alesia
-Cadgas
-Erik (assumed note taker)
-Martin
+Participants:   
+Alesia   
+Cadgas   
+Erik   
+Martin   
 
 ## Notes
 
