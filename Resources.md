@@ -14,6 +14,9 @@
 
 # Documents
 
+[One Pager (draft).odt](https://github.com/user-attachments/files/26482777/One.Pager.draft.odt)
+> the original file for making One Pager pdfs   
+
 [Team Contract_Group 01_26.docx](https://github.com/user-attachments/files/26482737/Team.Contract_Group.01_26.docx)
 > the DOC one which was signed by the team   
 
