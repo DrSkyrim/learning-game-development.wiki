@@ -15,8 +15,10 @@
 # Documents
 
 [Team Contract_Group 01_26.docx](https://github.com/user-attachments/files/26482737/Team.Contract_Group.01_26.docx)
-> the DOC one which was signed by the team
+> the DOC one which was signed by the team   
+
 [Team Contract_Group 01_26_eSign Image.pdf](https://github.com/user-attachments/files/26482768/Team.Contract_Group.01_26_eSign.Image.pdf)
-> the Contract which was uploaded to Moodle as the assignment
+> the Contract which was uploaded to Moodle as the assignment   
+
 [MIRO Board](https://miro.com/app/board/uXjVGp3lo2k=/)
-> art related or whatnot
+> art related or whatnot   
