@@ -64,7 +64,54 @@ Erik
 Martin [online]   
 
 ## Notes
-
+* the meeting starts late
+> * the study group room was occupied by a person who had no booking
+> * it took two reminders and 20 minutes before they left the group room 
+* Martin provided an overview on Godot through Discord streaming
+* First half: to assure that Erik and Cagdas had an overview of the engine
+> * both have been working with Unity and other engines, thus connecting the dots with previous knowledge with the Godot logic
+> * both have been working with some programming language, thus Martin showed how the programming part looks in Godot
+* Second half: to assure Alesia has an overview of the engine
+> * to streamline the process, the intention was to calibrate Alesia to use Godot's asset folders for presenting their art
+> * Martin familiarized Alesia with Godot's art part and folder structure
+* GitHub section
+> * Martin promoted the idea that GitHub's issues could be used as a task manager
+> * Erik was onboard with the idea, to limit the platforms used for the project
+> > * Moodle
+> > * Discord
+> > * Gmail
+> > * Classroom for other courses
+> > * Too many platforms to keep track in
+> * Martin provided an overview for Erik to issue and pull request structure
+> * Martin provided an overview for Alesia how to push and pull via GitHub
+* Level Builing discussion
+> * Martin promoted the idea that levels could be build in JSON format
+> * Erik hoped to have something like PuzzleScript type level building for more module approach
+> * insert here tired and heated conversation that was circling in the middle of the Baltic Sea like Helsinki-Tallinn tunnel plan
+> * both Erik and Martin realized that tilemapping is the solution
+*  Martin & Alesia calibrating on tile size
+> * agreed tile size: 64x64
+> * Cagdas was included in the discussion, yet the screen resolution was left as their homework
+* Following role updates
+> * After Martin gets the first prototype done with tilemap, they can focus better with the mechanics and performance of the product
+> * Alesia updates the tilemap according to polishes and inclusions 
+> * Cadgas assumes Level Designer role with the tilemaps and scene structure
+* Erik created some tasks in GitHub to test the feature
+* Agreed that GitHub's Wiki serves the documentation place for
+> * Meeting Notes
+> * Game Design Document
+> * Wish list (Designer), and
+> * Open Q&A matters related to project (aka Wishlist for Artist and Programmer)
+* The meeting ended up with more detailed conversation about the web page and capybara
+> * Cadgas got really excited with the possibilities
+> * Capybara's outfits were agreed to be reduced from hat+outfit combo to just hat for the MVP
+> * the team encouraged to the designer to focus on core matters but include any potential ideas to wish list
+> > * shops and using promotion codes from the web page to unlock stuff in the game was seen as wish list material until the team is confident to continue with the idea
+* Minimum Valuable Product (MVP) was restated as
+> * 10 levels
+> * 3 different fruits/vegetables
+> * playable on both PC and Mobile
+ 
 End of the meeting   
 # Easter Check-In Meeting
 ## Overview
