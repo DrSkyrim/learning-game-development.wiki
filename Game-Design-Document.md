@@ -36,13 +36,18 @@
 
 ## Mechanics
 
-> *
-> * Undo System: If the player makes an accidental move, they are able to undo their move using Z button.
-> * Restart R: A quick R key shortcut to instantly reset the level.
+### Player Actions & Controls
+
+**Movement Input:** The player uses WASD and Arrow Keys to choose a direction, movements are separated to identify GMO and non-GMO products.
+**Undo System:** If the player makes an accidental move, they are able to undo their move using Z button.
+**Restart R:** A quick R key shortcut to instantly reset the level.
+
+### Core Movement: Slide Mechanic
+**Sliding:** Simple movement on grid, when player inputs the command through WASD or Arrow keys, boxes slide.
 
 ## Narrative
 
-Elaborate here all in-game narrative related elements, such as characters, items and locations
+Elaborate here all in-game narrative related elements, such as characters, items and locations (missing yet)
 
 ## Visuals
 
@@ -80,3 +85,10 @@ Elaborate here all in-game narrative related elements, such as characters, items
 ## Placeholder
 
 > * Grayboxing(?)
+
+
+
+
+I am attaching the core loop scheme on Miro board, if a problem happens, please let me know.
+
+https://miro.com/welcomeonboard/WmQ2cnR3enIzV2pLS3VNbmlBK2JXb0JDcXhNdU1zSmZyUXFRVHQyVWV1U1BSc2xkbVV0Z294NWdUblhtVW1RTlJPcXdaTHVKbHpQQ2k2SkRqQWU2Q056b1FDL2JTaW8wNmRBMG5SK1l2TTAyOXBmaHhodnkyV2NvWTJrdk9UenhzVXVvMm53MW9OWFg5bkJoVXZxdFhRPT0hdjE=?share_link_id=388488765706
