@@ -6,10 +6,10 @@ Observing: [Playtest sheet (Template).docx](https://github.com/user-attachments/
 
 # Playtest 1 (9.4.2026)
 ## Overview
-Type: Informal
-Time: 19:30 - 20:30
-Place: Astra (Ground Floor)
-Testers: 2
+Type: Informal   
+Time: 19:30 - 20:30   
+Place: Astra (Ground Floor)   
+Testers: 2   
 
 Goal: to verify that the prototype is playable and players are able to get the basic idea
 
@@ -28,10 +28,10 @@ They both [testers] stated that it would be cool if we put more fruit/veggies in
 
 # Playtest 2 (10.4.2026)
 ## Overview
-Type: Course Seminar
-Time: 16:15 - 18:00
-Place: A402 (?)
-Testers: 
+Type: Course Seminar   
+Time: 16:15 - 18:00   
+Place: A402 (?)   
+Testers:    
 
 Goal: to demonstrate the course responsible that we are on the correct pace and to observe how the ludic goal plays out.
 
