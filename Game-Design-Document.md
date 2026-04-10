@@ -89,6 +89,5 @@ Elaborate here all in-game narrative related elements, such as characters, items
 
 
 
-I am attaching the core loop scheme on Miro board, if a problem happens, please let me know.
+I am attaching the core loop scheme on [Miro board](https://miro.com/welcomeonboard/WmQ2cnR3enIzV2pLS3VNbmlBK2JXb0JDcXhNdU1zSmZyUXFRVHQyVWV1U1BSc2xkbVV0Z294NWdUblhtVW1RTlJPcXdaTHVKbHpQQ2k2SkRqQWU2Q056b1FDL2JTaW8wNmRBMG5SK1l2TTAyOXBmaHhodnkyV2NvWTJrdk9UenhzVXVvMm53MW9OWFg5bkJoVXZxdFhRPT0hdjE=?share_link_id=388488765706) if a problem happens, please let me know.
 
-https://miro.com/welcomeonboard/WmQ2cnR3enIzV2pLS3VNbmlBK2JXb0JDcXhNdU1zSmZyUXFRVHQyVWV1U1BSc2xkbVV0Z294NWdUblhtVW1RTlJPcXdaTHVKbHpQQ2k2SkRqQWU2Q056b1FDL2JTaW8wNmRBMG5SK1l2TTAyOXBmaHhodnkyV2NvWTJrdk9UenhzVXVvMm53MW9OWFg5bkJoVXZxdFhRPT0hdjE=?share_link_id=388488765706
