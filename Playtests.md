@@ -14,7 +14,7 @@ Testers: 2
 Goal: to verify that the prototype is playable and players are able to get the basic idea
 
 ## Notes
-_Following notes are by Game Designer and they were copied from the Discord channel. The playtest was organized as a quick exchange playtest, initiated by other group in the Learning Game Development course. Names have been anonymized._   
+_Following notes are by the Designer and they were copied from our group's #playtest Discord channel. The playtest was organized as a quick exchange playtest, initiated by other group in the Learning Game Development course. Names have been anonymized._   
 
 Notable things about todays test:   
 Tester A: They said these type of games is not exactly his favorite ones(genre), beside that if they is needed to play this game, they would play until the end. They suggested that a score mechanic would suit in the game, so if GMO products gathered by organic box, then player should get - (minus) points. They found the game logic quite understandable and simple. They also liked the movement.
