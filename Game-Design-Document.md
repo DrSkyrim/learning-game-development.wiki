@@ -68,7 +68,11 @@ Elaborate here all in-game narrative related elements, such as characters, items
 
 ## Assets
 
-* Visual Assets
+> * Volume slider
+> * Mute/unmute music (also a keyboard button could work) 🔇
+> * Credits
+> * Saturation settings(this is little bit detail but if we can do this, would look so professional)
+> * Resolution (again detail)
 > * Grid Background (made by grid cells)
 > * Fruits and Vegetables ( with and without GMO)
 > * UI elements
