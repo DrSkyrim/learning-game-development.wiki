@@ -1,6 +1,6 @@
 # Game title: Organic Slide
 ## Overview
-> * Organic Slide is a free singleplayer tile-sliding puzzle game that aims to entertain people while showing them differences and the flaws of the GMO that appear flawless to people. 
+> * Organic Slide is a free singleplayer tile-sliding puzzle game that aims to entertain people while showing them differences and the flaws of the Non-organic products that appear flawless to people. 
 * Theme
 > * Common point of laboratory and nature
 * Setting 
@@ -13,16 +13,16 @@
 > * Main Genre: Tile-Sliding Puzzle 
 > * Sub Genre: Grid-based Puzzle
 * Ludic Goal
-> * To collect all the fruit and vegetables at each level by the movable boxes according to their type (Organic or GMO). The winning condition is satisfied when there is no fruit left. Player’s main motivation is to solve the puzzle in the fewest number of moves possible and pass to the next level. 
+> * To collect all the fruit and vegetables at each level by the movable boxes according to their type (Organic or Non-organic). The winning condition is satisfied when there is no fruit left. Player’s main motivation is to solve the puzzle in the fewest number of moves possible and pass to the next level. 
 * Serious Game Genre
 > * Educative & Entertainment (Edutainment) - Awareness raising
 * Serious Goal
-> * To create awareness among players about the difference between "organic" and "GMO".
+> * To create awareness among players about the difference between "organic" and "non-organic". Their looking will let players understand and separate each.
 * Target platform(s)
-> * PC, preferably web (itch.io)
+> * Priority is Mobile(.apk format), also will be playable on PC through itch.io.
 * Target Audience
 > 1. People who interested in puzzle games
-> 2. Children in school age that needs to be raised awareness about GMO and organic product differences 
+> 2. Children in school age that needs to be raised awareness about non-organic products and organic product differences 
 * Elevator Pitch
 > * Short elevator pitch here
 * Product Scope
@@ -38,12 +38,12 @@
 
 ### Player Actions & Controls
 
-**Movement Input:** The player uses WASD and Arrow Keys to choose a direction, movements are separated to identify GMO and non-GMO products.
-**Undo System:** If the player makes an accidental move, they are able to undo their move using Z button.
-**Restart R:** A quick R key shortcut to instantly reset the level.
+**Movement Input:** The player uses WASD and Arrow Keys to choose a direction, movements are separated to identify organic and non-organic products. In mobile, movements are swipe based.
+**Undo System:** If the player makes an accidental move, they are able to undo their move using Z button. In mobile, there will be button for undo option.
+**Restart R:** A quick R key shortcut to instantly reset the level. In mobile, there will be button for restart option.
 
 ### Core Movement: Slide Mechanic
-**Sliding:** Simple movement on grid, when player inputs the command through WASD or Arrow keys, boxes slide.
+**Sliding:** Simple movement on grid, when player inputs the command through WASD or Arrow keys, boxes slide. The grid doesn’t move, but the object being targeted moves.
 
 ## Narrative
 
@@ -51,17 +51,17 @@ Elaborate here all in-game narrative related elements, such as characters, items
 
 ## Visuals
 
-* Sprites of GMO and organic fruits and vegetables 
+* Sprites of non-organic and organic fruits and vegetables 
 * Grid cell 
 * Grid’s frame (walls) 
 * UI 
 * Background images and game cover image 
 * Game mascot capybara 
-* Separate boxes to collect organic and GMO products 
+* Separate boxes to collect organic and non-organic products 
 
 ## Gameplay & Flow
 
-* Level Start: Level loads, the move counter is reset to 0, and the boxes and GMO and non-GMO products appear in the grids.
+* Level Start: Level loads, the move counter is reset to 0, and the boxes and non-organic and organic products appear in the grids.
 * Core Loop: Player uses the WASD and arrow keys to move the boxes across the designed grid.
 * Feedback: When a fruit is collected by correct box, a simple "pop" sound and a visual effect shows up.
 * Win Condition: When all the fruits on the grid have collected by correct boxes, the "Congratulations" screen appears and player can continue to next level.
@@ -74,9 +74,10 @@ Elaborate here all in-game narrative related elements, such as characters, items
 > * Saturation settings(this is little bit detail but if we can do this, would look so professional)
 > * Resolution (again detail)
 > * Grid Background (made by grid cells)
-> * Fruits and Vegetables ( with and without GMO)
+> * Fruits and Vegetables (organic & non-organic)
 > * UI elements
 > * Game cover and background images
+> * Colorblind Mode (only if we complete the game early, we can consider doing it)
 
 * Audio Assets
 > * Sound effects for winning scene celebration
