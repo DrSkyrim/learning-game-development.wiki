@@ -25,3 +25,5 @@
 
 [MIRO Board](https://miro.com/app/board/uXjVGp3lo2k=/)
 > art related or whatnot   
+   
+[Programmer's Video Tutorial](https://drive.google.com/drive/u/1/folders/17iwM0YRKQebXB1F1MGlJgDeb6vXmT7Z0)   
