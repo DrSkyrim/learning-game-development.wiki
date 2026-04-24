@@ -37,3 +37,8 @@ Goal: to demonstrate the course responsible that we are on the correct pace and 
 
 ## Notes
 Type something here.
+
+## Prefilled Documents   
+[Playtest plan (Team assignment 2).pdf](https://github.com/user-attachments/files/27051122/Playtest.plan.Team.assignment.2.pdf)   
+
+[Playtest sheet (Team assignment 2).docx](https://github.com/user-attachments/files/27051180/Playtest.sheet.Team.assignment.2.docx)
