@@ -26,4 +26,7 @@
 [MIRO Board](https://miro.com/app/board/uXjVGp3lo2k=/)
 > art related or whatnot   
    
+[Capybara game asset list.xlsx](https://github.com/user-attachments/files/27153326/Capybara.game.asset.list.xlsx)
+> List of assets needed for the game
+
 [Programmer's Video Tutorial](https://drive.google.com/drive/u/1/folders/17iwM0YRKQebXB1F1MGlJgDeb6vXmT7Z0)   
