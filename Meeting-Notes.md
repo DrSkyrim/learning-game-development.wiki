@@ -220,4 +220,66 @@ Martin
 > * the focus should be to get the white-ishbox prototype done so a proper understanding of the level design challenges could be studied
    
 _End of the meeting_   
+
+# Post-Team Assignment 2 Meeting
+## Overview   
+Date: 28.04.2026   
+Time: 14:15 - 15:15   
+Location: A210 (Group Class Room)  
+Description: [Agenda]  
+* Review playtest observations   
+* Calibrate the design direction   
+* Establish art/code targets for next on class playtest   
+* Plan playtest session for this Friday   
+   
+Participants:   
+Alesia   
+Cadgas   
+Erik   
+Martin   
+
+## Notes
+* meeting started with the Producer checking how the team members are, and none of them responded by stating a state of feeling   
+* all members shared their observations from the playtest   
+> * general consensus was that the lack of story heavily impacted the playtest plan   
+> * the onboarding levels were seen too easy
+> * the programmer raised the observation feedback that the first 5 levels can be implemented as Tutorial Mode
+> * the latter half of the build was not perceived happily by the team yet it provided a good opportunity to collect bug fixing data
+* observation feedbacks which team agreed to ignore for the current scope of the project
+> * the designer raised the observation feedback about a mode where the player would compete against the AI
+> * this feedback was chosen to be included in the "further development wish list" because the mode was not seen relevant for the serious goal the project has
+> * the producer requested to ignore the feedback from one of the 3 "new to the concept" playtesters entirely because lack of the attitude of the tester and how the tester did not provide any valuable insights/feedback
+> * the only unique information that the tester provided which was not documented by that time was that the first iteration cannot be classified as a game nor even a mini-game
+> * the same tester was the only tester who refused to have any brainstorming conversation with observers to tackle potential issues they perceived during their gameplay
+> * all other points that the same tester provided (such as narrative guidance, onboarding, control information and difficulty curve) were already brainstormed with the previous testers (one of them being "new to the concept")
+> * the producer saw this particular playtesters feedback being unrespectful for the work that the team has done, especially when other non-course related projects affecting the workload of this project are considered
+> * rest of the team approved the producer's wish
+* design related focus
+> * artist was directed to have focus more on the story introduction and end of the level images instead of animations, to tackle better the main concern of the playtest
+> * programmer was requested to focus this week on bug fixes and creating placeholders for the artist's work, so for the next week the programmer can focus properly on the touch screen inputs
+> * programmer agreed to implement the first 5 levels as the Tutorial Mode
+> * designer was requested to focus on polishing the latter 5 levels to feel like they are in the same game
+> > * levels were broken for many purposes, thus it was difficult to evaluate if they were working
+> > * as the general feedback of the playtest was that the game was too easy, a proper level design focus can be applied
+> > * the producer asked the designer to redesign levels to meet 8x8 tile structure and have specific purpose (onboarding, verify, challenge)
+> > * the designer asked if they can design up to 20 levels; producer stated that they can but the designer should be ready to cut those level to 10 in the later iterations so they have a proper time to focus on polishing the game feel for each level
+> * the designer was also requested to specify how the gameplay screen looks like, so rest of the team has a better understanding how UI elements fit the game
+* other design related topics
+> * the programmer requested the information about new mechanics to be implemented, as they should be there now or we are out of time
+> * only ice physics were asked to be implemented if there is a time
+> * the designer asked if the tile size can be reduced
+> * for the time being, the producer stated the 48x48 can be tested; the programmer saw the request easy to do but they did not see a proper validation for it; the artist's work was seen more snowballing
+> * the producer asked about the itch.io build to be done by this Friday so another playtest can be arranged; the programmer was willing to make any build that the producer requests (there might be some issues to recognize sarcastic tones in the transcription)
+> * the artist requested the verification for their list of assets needed; the producer asked if they are in the GitHub and promised to check that later
+> * the programmer requested to the producer to list all agreed tasks with pen and paper so they are not forgotten
+* tasks and upcoming Friday testing
+> * the producer stated for programmer and artist that they do not need to get all tasks done by Friday, the priority should be in the story introduction and level ending scenes
+> * itch.io build was also stated as a priority despite not having the touch input, so on Friday the itch.io page can be tested with the playtesters
+> > * screen size adjustments
+> > * removing the need of 48x48 tiles due to the target hardware
+> * for the upcoming Friday, there has to be something changed from the previous Friday to justify the playtest plan and session
+> * the producer reminded the mentality that a game should be ideally tested at least once a week
+* since the time ran out, the proper discussion on arranging the play testing for Friday will be handled later
+   
+_End of the meeting_   
      
